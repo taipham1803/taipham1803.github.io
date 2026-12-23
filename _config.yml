@@ -1,0 +1,2 @@
+# Serve the app link file too (GitHub Pages skips dot folders otherwise).
+include: [".well-known"]

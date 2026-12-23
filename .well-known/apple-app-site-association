@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3WSK38FPS3.taipn.space.globeradio"],
+        "components": [
+          { "/": "/globe-radio-releases/play/*", "comment": "Globe Radio stations and favorites" }
+        ]
+      }
+    ]
+  }
+}
